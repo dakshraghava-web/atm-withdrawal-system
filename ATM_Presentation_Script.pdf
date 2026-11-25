@@ -1,0 +1,154 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+7 0 obj
+<< /Length 7406 >>
+stream
+0.100 0.250 0.580 rg
+0.00 759.89 595.28 82.00 re f
+1.000 1.000 1.000 rg
+BT /F2 14.2 Tf 1 0 0 1 40.00 805.89 Tm (ATM Withdrawal System - Solo Presentation Script) Tj ET
+0.840 0.900 1.000 rg
+BT /F1 9.6 Tf 1 0 0 1 40.00 785.89 Tm (Python Exception Handling Project  |  Concepts: try, except, finally) Tj ET
+0.180 0.420 0.850 rg
+415.28 777.89 140.00 34.00 re f
+1.000 1.000 1.000 rg
+BT /F2 8.8 Tf 1 0 0 1 424.28 796.89 Tm (Target Time: ~4 min 15 sec) Tj ET
+BT /F1 7.8 Tf 1 0 0 1 424.28 784.89 Tm (\(Safe under 5-minute limit\)) Tj ET
+0.965 0.975 0.995 rg
+40.00 619.69 515.28 120.20 re f
+0.150 0.390 0.920 rg
+40.00 619.69 3.50 120.20 re f
+0.100 0.220 0.520 rg
+BT /F2 10.2 Tf 1 0 0 1 51.00 724.89 Tm (1. OPENING & HOOK) Tj ET
+0.150 0.390 0.920 rg
+479.28 720.89 68.00 13.50 re f
+1.000 1.000 1.000 rg
+BT /F2 8.2 Tf 1 0 0 1 486.28 724.89 Tm (0:00 - 0:40) Tj ET
+0.050 0.420 0.620 rg
+BT /F3 8.6 Tf 1 0 0 1 51.00 711.89 Tm ([Smile, make eye contact, speak naturally]) Tj ET
+0.120 0.160 0.230 rg
+BT /F1 9.3 Tf 1 0 0 1 51.00 698.89 Tm (Good morning/afternoon everyone! Today I am presenting my Python project: the ATM Withdrawal) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 686.69 Tm (System, built around one of the most practical concepts in programming - Exception Handling) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 674.49 Tm (using try, except, and finally.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 658.29 Tm (Think about the last time you used an ATM. What if you accidentally entered a wrong input, or) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 646.09 Tm (requested more money than your balance? The machine doesn't crash with a scary red error screen) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 633.89 Tm (- it handles it politely and still returns your card. That is exactly what I built in Python.) Tj ET
+0.965 0.975 0.995 rg
+40.00 490.49 515.28 120.20 re f
+0.150 0.390 0.920 rg
+40.00 490.49 3.50 120.20 re f
+0.100 0.220 0.520 rg
+BT /F2 10.2 Tf 1 0 0 1 51.00 595.69 Tm (2. PROJECT OVERVIEW & FEATURES) Tj ET
+0.150 0.390 0.920 rg
+479.28 591.69 68.00 13.50 re f
+1.000 1.000 1.000 rg
+BT /F2 8.2 Tf 1 0 0 1 486.28 595.69 Tm (0:40 - 1:25) Tj ET
+0.050 0.420 0.620 rg
+BT /F3 8.6 Tf 1 0 0 1 51.00 582.69 Tm ([Keep pace steady and clear]) Tj ET
+0.120 0.160 0.230 rg
+BT /F1 9.3 Tf 1 0 0 1 51.00 569.69 Tm (Without exception handling, even a small typo - like typing letters instead of a number -) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 557.49 Tm (immediately crashes a Python program. My goal was to build a clean, menu-driven ATM simulation) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 545.29 Tm (that stays completely crash-proof.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 529.09 Tm (Key features include: 4-digit PIN authentication \(with a 3-attempt limit\), balance check, cash) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 516.89 Tm (deposit, cash withdrawal with automatic Rs. 500, 200, and 100 note breakdown, a daily withdrawal) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 504.69 Tm (limit of Rs. 5,000, and a full transaction history.) Tj ET
+0.965 0.975 0.995 rg
+40.00 304.49 515.28 177.00 re f
+0.150 0.390 0.920 rg
+40.00 304.49 3.50 177.00 re f
+0.100 0.220 0.520 rg
+BT /F2 10.2 Tf 1 0 0 1 51.00 466.49 Tm (3. HOW try, except & finally WORK IN THE CODE) Tj ET
+0.150 0.390 0.920 rg
+479.28 462.49 68.00 13.50 re f
+1.000 1.000 1.000 rg
+BT /F2 8.2 Tf 1 0 0 1 486.28 466.49 Tm (1:25 - 2:35) Tj ET
+0.050 0.420 0.620 rg
+BT /F3 8.6 Tf 1 0 0 1 51.00 453.49 Tm ([Show withdraw_money\(\) in atm_withdrawal.py on screen]) Tj ET
+0.120 0.160 0.230 rg
+BT /F1 9.3 Tf 1 0 0 1 51.00 440.49 Tm (Let's look at the heart of the project - everything revolves around three blocks:) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 424.29 Tm (- try block: Runs the risky operations. It converts the user's input to a number and checks our) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 412.09 Tm (ATM rules: positive amount, multiple of Rs. 100, within daily limit, and within available) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 399.89 Tm (balance. If valid, it deducts cash and calculates notes.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 383.69 Tm (- except blocks: Whenever something goes wrong, Python jumps here instead of crashing. It) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 371.49 Tm (catches ValueError \(like typing 'abc'\) plus custom exceptions for invalid amounts, daily limit) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 359.29 Tm (exceeded, and insufficient balance - showing a friendly message.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 343.09 Tm (- finally block: This is the best part. Whether the withdrawal succeeds OR fails, finally ALWAYS) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 330.89 Tm (runs. It logs every attempt with a timestamp into transaction history, and at session exit it) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 318.69 Tm (always reminds the user to collect their card.) Tj ET
+0.965 0.975 0.995 rg
+40.00 155.09 515.28 140.40 re f
+0.150 0.390 0.920 rg
+40.00 155.09 3.50 140.40 re f
+0.100 0.220 0.520 rg
+BT /F2 10.2 Tf 1 0 0 1 51.00 280.49 Tm (4. QUICK LIVE DEMO) Tj ET
+0.150 0.390 0.920 rg
+479.28 276.49 68.00 13.50 re f
+1.000 1.000 1.000 rg
+BT /F2 8.2 Tf 1 0 0 1 486.28 280.49 Tm (2:35 - 3:45) Tj ET
+0.050 0.420 0.620 rg
+BT /F3 8.6 Tf 1 0 0 1 51.00 267.49 Tm ([Switch to terminal -> run: python atm_withdrawal.py  |  Default PIN: 1234]) Tj ET
+0.120 0.160 0.230 rg
+BT /F1 9.3 Tf 1 0 0 1 51.00 254.49 Tm (Let me show this live in under a minute with three quick tests:) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 238.29 Tm (1\) Valid Withdrawal \(Option 2 -> enter 1800\): Deducts Rs. 1,800, dispenses 3x500, 1x200, 1x100) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 226.09 Tm (notes, and prints the receipt.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 209.89 Tm (2\) Invalid Text Input \(Option 2 -> enter abc\): Zero crash! except ValueError catches it cleanly,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 197.69 Tm (and finally still logs the attempt.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 181.49 Tm (3\) Over-Limit / High Amount \(Option 2 -> enter 9000\): Caught cleanly again! Then press Option 5) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 169.29 Tm (to exit - our session finally block says thank you and reminds us to collect our card.) Tj ET
+0.965 0.975 0.995 rg
+40.00 38.09 515.28 108.00 re f
+0.150 0.390 0.920 rg
+40.00 38.09 3.50 108.00 re f
+0.100 0.220 0.520 rg
+BT /F2 10.2 Tf 1 0 0 1 51.00 131.09 Tm (5. CONCLUSION & Q&A) Tj ET
+0.150 0.390 0.920 rg
+479.28 127.09 68.00 13.50 re f
+1.000 1.000 1.000 rg
+BT /F2 8.2 Tf 1 0 0 1 486.28 131.09 Tm (3:45 - 4:15) Tj ET
+0.050 0.420 0.620 rg
+BT /F3 8.6 Tf 1 0 0 1 51.00 118.09 Tm ([Pause, smile, and wrap up confidently]) Tj ET
+0.120 0.160 0.230 rg
+BT /F1 9.3 Tf 1 0 0 1 51.00 105.09 Tm (To wrap up: this project showed me that good software isn't just about working when users do) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 92.89 Tm (everything right - it is about staying safe and reliable when things go wrong. Using try,) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 80.69 Tm (except, and finally, we built a dependable ATM system in pure Python with zero external) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 68.49 Tm (libraries, backed by 9 automated unit tests.) Tj ET
+BT /F1 9.3 Tf 1 0 0 1 51.00 52.29 Tm (Thank you so much for listening! I would be happy to take any questions.) Tj ET
+0.800 0.840 0.900 RG
+0.80 w 40.00 38.00 m 555.28 38.00 l S
+0.380 0.440 0.530 rg
+BT /F1 8.2 Tf 1 0 0 1 40.00 25.00 Tm (Pacing Tip: ~125-135 words/min \(speaking + live demo fits in 4:15 - 4:45\).) Tj ET
+BT /F2 8.0 Tf 1 0 0 1 359.28 25.00 Tm (GitHub: dakshraghava-web/atm-withdrawal-system) Tj ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000000490 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+7948
+%%EOF

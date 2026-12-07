@@ -1,17 +1,31 @@
-# Exception Handling-based Projects (Python)
+# ATM Withdrawal System
 
-| No. | Project name              | Concepts used                  | File                           |
-|-----|---------------------------|--------------------------------|--------------------------------|
-| 1   | ATM Withdrawal System     | try, except, finally           | atm_withdrawal_system.py       |
-| 2   | Safe Calculator           | ZeroDivisionError, ValueError  | safe_calculator.py             |
-| 3   | Student Marks Validator   | Custom Exceptions              | student_marks_validator.py     |
-| 4   | Bank Transaction System   | Exception Handling, OOPs       | bank_transaction_system.py     |
-| 5   | File Reading Application  | File Handling, Exception Handling | file_reading_application.py |
+An exception-handling-based Python project demonstrating **`try`**, **`except`**, and **`finally`** blocks in a realistic ATM Withdrawal System.
 
-## How to run
-Requires Python 3.8+ (no external libraries).
+## Concepts Used
+- **`try` / `except` / `finally`**:
+  - `try`: Executes input parsing, PIN verification, and balance/limit validation.
+  - `except`: Catches both built-in exceptions (`ValueError`, `TypeError`, `KeyboardInterrupt`, `EOFError`) and custom ATM exceptions (`InvalidPinError`, `AccountLockedError`, `InvalidAmountError`, `InsufficientFundsError`, `DailyLimitExceededError`).
+  - `finally`: Guarantees transaction logging on every withdrawal/deposit attempt and prints a safe session-closing message when exiting.
 
-    python main.py                       # menu for all projects
-    python atm_withdrawal_system.py      # or run any project directly
+## Project Structure
+- `exceptions.py` — Custom exception classes for ATM error cases.
+- `atm.py` — `ATMSystem` class containing core account, PIN, withdrawal, and deposit logic.
+- `main.py` — Interactive command-line ATM interface.
+- `test_atm.py` — Unit tests covering valid transactions and all exception paths.
 
-Demo ATM PIN: `1234`. Bank demo accounts: `1001`, `1002`.
+## How to Run
+
+### Run the interactive ATM CLI
+```bash
+python main.py
+```
+Default demo credentials:
+- **PIN:** `1234`
+- **Initial Balance:** `10000.00`
+- **Daily Withdrawal Limit:** `5000.00`
+
+### Run the unit tests
+```bash
+python -m unittest test_atm.py -v
+```

@@ -1,39 +1,99 @@
-"""
-Exception Handling-based Projects - main menu
-Run:  python main.py
-"""
-import atm_withdrawal_system
-import safe_calculator
-import student_marks_validator
-import bank_transaction_system
-import file_reading_application
+"""Interactive CLI for the ATM Withdrawal System."""
 
-PROJECTS = {
-    "1": ("ATM Withdrawal System", atm_withdrawal_system.run),
-    "2": ("Safe Calculator", safe_calculator.run),
-    "3": ("Student Marks Validator", student_marks_validator.run),
-    "4": ("Bank Transaction System", bank_transaction_system.run),
-    "5": ("File Reading Application", file_reading_application.run),
-}
+from atm import ATMSystem
+from exceptions import ATMError, AccountLockedError
 
 
-def main():
-    while True:
-        print("\n===== Exception Handling Projects =====")
-        for key, (name, _) in PROJECTS.items():
-            print(f"{key}. {name}")
-        print("0. Exit")
+def authenticate(atm: ATMSystem) -> bool:
+    """Prompt the user for their PIN using try/except/finally."""
+    while not atm.is_locked:
         try:
-            choice = input("Select project: ").strip()
+            entered_pin = input("Enter your 4-digit PIN: ").strip()
+            if atm.verify_pin(entered_pin):
+                print(f"\nWelcome, {atm.account_holder}!")
+                return True
+        except AccountLockedError as exc:
+            print(f"\n[SECURITY ALERT] {exc}")
+            return False
+        except ATMError as exc:
+            print(f"[ERROR] {exc}")
         except (KeyboardInterrupt, EOFError):
-            break
-        if choice == "0":
-            break
-        if choice in PROJECTS:
-            PROJECTS[choice][1]()
-        else:
-            print("Invalid choice, try again.")
-    print("Goodbye!")
+            print("\nAuthentication cancelled.")
+            return False
+    return False
+
+
+def main() -> None:
+    """Run the interactive ATM session."""
+    atm = ATMSystem(
+        account_holder="Alex",
+        pin="1234",
+        initial_balance=10000.0,
+        daily_limit=5000.0,
+    )
+
+    print("=== Welcome to the ATM Withdrawal System ===")
+    print("(Demo PIN: 1234 | Initial Balance: 10000.00 | Daily Limit: 5000.00)\n")
+
+    try:
+        if not authenticate(atm):
+            return
+
+        while True:
+            print("\n--- ATM Menu ---")
+            print("1. Check Balance")
+            print("2. Withdraw Cash")
+            print("3. Deposit Cash")
+            print("4. Transaction History")
+            print("5. Exit")
+
+            try:
+                choice = input("Select an option (1-5): ").strip()
+
+                if choice == "1":
+                    print(f"Current Balance: {atm.check_balance():.2f}")
+
+                elif choice == "2":
+                    raw_amount = input("Enter withdrawal amount: ").strip()
+                    try:
+                        new_balance = atm.withdraw(raw_amount)
+                        print(f"Please collect your cash. New Balance: {new_balance:.2f}")
+                    except ATMError as exc:
+                        print(f"[WITHDRAWAL FAILED] {exc}")
+                    finally:
+                        print("Withdrawal attempt processed.")
+
+                elif choice == "3":
+                    raw_amount = input("Enter deposit amount: ").strip()
+                    try:
+                        new_balance = atm.deposit(raw_amount)
+                        print(f"Deposit successful. New Balance: {new_balance:.2f}")
+                    except ATMError as exc:
+                        print(f"[DEPOSIT FAILED] {exc}")
+                    finally:
+                        print("Deposit attempt processed.")
+
+                elif choice == "4":
+                    if not atm.transaction_log:
+                        print("No transactions recorded yet.")
+                    else:
+                        print("\n--- Transaction History ---")
+                        for entry in atm.transaction_log:
+                            print(entry)
+
+                elif choice == "5":
+                    print("Exiting ATM...")
+                    break
+
+                else:
+                    print("[ERROR] Invalid menu choice. Please enter 1 to 5.")
+
+            except (KeyboardInterrupt, EOFError):
+                print("\nSession interrupted by user.")
+                break
+
+    finally:
+        print("\nThank you for using the ATM Withdrawal System. Please take your card.")
 
 
 if __name__ == "__main__":

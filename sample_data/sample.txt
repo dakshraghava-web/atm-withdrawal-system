@@ -1,0 +1,3 @@
+Exception handling lets a program deal with errors gracefully.
+Python uses try, except, else and finally blocks for this.
+This is a sample file for the File Reading Application.
